@@ -1,0 +1,176 @@
+{
+  "version": "patient_cv_v1",
+  "seeds": [
+    20261206,
+    20261207
+  ],
+  "folds": [
+    [
+      "TCGA_DU_8165",
+      "TCGA_DU_7294",
+      "TCGA_DU_5874",
+      "TCGA_DU_6405",
+      "TCGA_DU_5853",
+      "TCGA_HT_7602",
+      "TCGA_HT_8018",
+      "TCGA_CS_6667",
+      "TCGA_HT_7877",
+      "TCGA_DU_7300",
+      "TCGA_DU_5849",
+      "TCGA_CS_6665",
+      "TCGA_DU_5851",
+      "TCGA_HT_8563",
+      "TCGA_DU_7306",
+      "TCGA_DU_6399",
+      "TCGA_DU_8166",
+      "TCGA_HT_8114",
+      "TCGA_HT_7616",
+      "TCGA_CS_6666",
+      "TCGA_HT_7684",
+      "TCGA_HT_7473",
+      "TCGA_FG_A4MT",
+      "TCGA_HT_A61A",
+      "TCGA_DU_7014",
+      "TCGA_DU_7018"
+    ],
+    [
+      "TCGA_CS_5395",
+      "TCGA_HT_7860",
+      "TCGA_DU_8163",
+      "TCGA_FG_5964",
+      "TCGA_DU_7309",
+      "TCGA_EZ_7264",
+      "TCGA_FG_6692",
+      "TCGA_FG_A60K",
+      "TCGA_HT_8111",
+      "TCGA_HT_7879",
+      "TCGA_HT_8113",
+      "TCGA_CS_4941",
+      "TCGA_DU_A5TP",
+      "TCGA_DU_7019",
+      "TCGA_HT_A61B",
+      "TCGA_HT_7690",
+      "TCGA_CS_4944",
+      "TCGA_FG_7637",
+      "TCGA_DU_A5TR",
+      "TCGA_HT_7608",
+      "TCGA_DU_6400",
+      "TCGA_DU_7304",
+      "TCGA_FG_8189",
+      "TCGA_DU_7010",
+      "TCGA_HT_8105",
+      "TCGA_DU_7008"
+    ],
+    [
+      "TCGA_HT_7680",
+      "TCGA_HT_7692",
+      "TCGA_DU_A5TY",
+      "TCGA_DU_7299",
+      "TCGA_CS_6290",
+      "TCGA_CS_4942",
+      "TCGA_HT_8107",
+      "TCGA_DU_5854",
+      "TCGA_HT_A616",
+      "TCGA_HT_7874",
+      "TCGA_DU_7013",
+      "TCGA_DU_A5TT",
+      "TCGA_HT_7693",
+      "TCGA_FG_6688",
+      "TCGA_FG_6691",
+      "TCGA_FG_7634",
+      "TCGA_DU_8164",
+      "TCGA_DU_8167",
+      "TCGA_CS_5396",
+      "TCGA_DU_7298",
+      "TCGA_DU_A5TU",
+      "TCGA_DU_5871",
+      "TCGA_HT_7694",
+      "TCGA_FG_6689",
+      "TCGA_HT_7882",
+      "TCGA_FG_A4MU"
+    ]
+  ],
+  "patient_load_stratified": true,
+  "candidates": [
+    "uniform",
+    "hard",
+    "mirror0",
+    "mirror_low_l2",
+    "ensemble"
+  ],
+  "model_specs": {
+    "uniform": [
+      "uniform",
+      false,
+      0.001
+    ],
+    "hard": [
+      "hard0",
+      false,
+      0.001
+    ],
+    "mirror0": [
+      "hard0",
+      true,
+      0.001
+    ],
+    "mirror1": [
+      "hard1",
+      true,
+      0.001
+    ],
+    "mirror_low_l2": [
+      "hard0",
+      true,
+      0.0001
+    ]
+  },
+  "components": 40,
+  "thresholds": [
+    0.25,
+    0.4,
+    0.55,
+    0.7,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "positive_budget": 250,
+  "negative_budget": 750,
+  "pools": {
+    "positive_boundary": 125,
+    "positive_interior": 125,
+    "negative_ring": 250,
+    "negative_foreground": 400,
+    "negative_background": 100
+  },
+  "image_features": "unchanged context_v1, mirrored features recomputed from mirrored images",
+  "pca_and_scalers": "refitted on training patients of each fold only",
+  "region_selector": "trained only using predictions made without seeing the patient",
+  "test_arrays_used": false,
+  "validation_used_for_selection": false,
+  "selection_score_note": "OOF scores select candidates; they are not an independent final test. Region-level CV is a training selection diagnostic, not nested validation of the entire stacked pipeline.",
+  "source_sha256": {
+    "09_dogrulama.py": "032ce63156beaaff0908e629473bd3d7621cf39d4c9c08edf6481d3ca7a2be08",
+    "10_ayar_taramasi.py": "bad1fd4fdcbe6ac3b210853c44a346cc3762cbbe913b66f421c9876968f56eff",
+    "11_doku_ozellikleri.py": "3fdab2042780dc8a6a4563ab8fca8a7aa4d0c79a3ea3104427cfda83a5750449",
+    "12_baglam_deneyi.py": "a8aa191cf81590652bb76ef1d6d7aee9293f02763f8aa3c30fb384482bdd4649",
+    "13_son_islem.py": "c5efb93830cda1c7cf9d421e06710af56dc76e25f569bbe507d11b8aed987e21",
+    "14_komsu_kesit.py": "c11adcdbe8a27ee46cb682a9b79da0011c0f0ab780c0f296c6ede0528b1ecd57",
+    "16_pca_bilgi_kontrolu.py": "146e7234df54507f4560d6cbc7777bf575d974f12275ffc95e9b05696d47e9e5",
+    "17_bolge_secimi.py": "c6d45b3dc00bea15f2f5ed75bd946fbaee3a3023b607a8ee86950d8303db10aa"
+  },
+  "train_manifest_sha256": "f01b0204dc66e303c16dfa4be31eb5f91693db0b23d6d2f4a18dd40ab57137a0",
+  "region_modes": [
+    "raw",
+    "largest",
+    "top1",
+    "ranked",
+    "keep025",
+    "keep050",
+    "keep075"
+  ],
+  "region_l2": 0.01,
+  "implementation_note": "Raw thresholded mask added as a postprocessing control during training-only implementation, before selection or validation array access."
+}

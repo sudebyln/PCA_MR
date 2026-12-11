@@ -1,0 +1,79 @@
+{
+  "durum": "k10_l2_0.01_baslangic_karsilastirmasi_nihai_degil",
+  "negatif_katsayisi": 3,
+  "bilesen_sayisi": 10,
+  "l2": 0.01,
+  "esik": 0.75,
+  "model_dosyasi": "lojistik_1_3_k10.npz",
+  "ortalama_hasta_dice": 0.23505323909514242,
+  "olcut": "pozitif_referansli_hastalarin_ortalama_hasta_dice_degeri",
+  "hasta_puani": "hastanin_tum_kesitlerinde_TP_FP_FN_toplanir",
+  "val_kesit_sayisi": 583,
+  "val_hasta_sayisi": 16,
+  "pozitif_val_hasta_sayisi": 16,
+  "pozitif_val_kesit_sayisi": 199,
+  "aday_esikler": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "oran_bazinda_en_iyiler": [
+    {
+      "negatif_katsayisi": 1,
+      "esik": 0.9,
+      "ortalama_hasta_dice": 0.22804936253971736
+    },
+    {
+      "negatif_katsayisi": 2,
+      "esik": 0.8,
+      "ortalama_hasta_dice": 0.23070418262363107
+    },
+    {
+      "negatif_katsayisi": 3,
+      "esik": 0.75,
+      "ortalama_hasta_dice": 0.23505323909514242
+    }
+  ],
+  "modeller": [
+    {
+      "oran": 1,
+      "dosya": "lojistik_1_1_k10.npz",
+      "l2": 0.01,
+      "sha256": "522ae44796b8747eb3d81938bfbc7a0c578e31287da0f169ab330308bd285c2a"
+    },
+    {
+      "oran": 2,
+      "dosya": "lojistik_1_2_k10.npz",
+      "l2": 0.01,
+      "sha256": "58ff83e4f65ba6fe13afe92547ae1a8720515bdec03d5230b2c7742c5fe6d5b9"
+    },
+    {
+      "oran": 3,
+      "dosya": "lojistik_1_3_k10.npz",
+      "l2": 0.01,
+      "sha256": "94a41460a2391562a13e383ce5973848f7408dbc34dd6d15fc8683923b542cdc"
+    }
+  ],
+  "birlestirme_en_buyuk_skor_hatasi": 1.7763568394002505e-15,
+  "hizli_esik_sayimi_dogrulandi": true,
+  "esitlik_kurali": "en_dusuk_oran_sonra_en_dusuk_esik",
+  "numpy_surumu": "2.2.6",
+  "sure_saniye": 18.061675300006755,
+  "test_verisi_kullanildi": false
+}

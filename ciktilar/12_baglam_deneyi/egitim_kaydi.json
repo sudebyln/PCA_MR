@@ -1,0 +1,56 @@
+[
+  {
+    "ad": "PCA20_LR",
+    "karesel": false,
+    "lr_giris_boyutu": 20,
+    "l2": 0.001,
+    "adim": 140,
+    "son_kayip": 0.17731221421859245,
+    "gradyan_normu": 1.3810701930435442e-15,
+    "ogrenme_orani": 3.984063719817288,
+    "gradyan_kontrol_hatasi": 2.5186798191542576e-10,
+    "referans": {
+      "kontrol_gecti": true,
+      "kayip_farki": 1.0547118733938987e-15,
+      "en_buyuk_olasilik_farki": 6.448131983222138e-07,
+      "referans_gradyan_normu": 7.938121483855784e-09,
+      "en_buyuk_agirlik_farki": 2.2098281310389822e-07,
+      "sabit_farki": 2.0577544157518446e-07,
+      "referans_iterasyon": 48
+    },
+    "kontroller_gecti": true,
+    "model_dosyasi": "PCA20_LR.npz",
+    "gradyan_toleransi": 1e-09,
+    "maksimum_hizlandirilmis_adim": 5000,
+    "maksimum_newton_adimi": 5,
+    "warm_start": false,
+    "optimizasyon": "FISTA_yeniden_baslatma_ve_Newton_son_duzeltmesi"
+  },
+  {
+    "ad": "PCA20_karesel_LR",
+    "karesel": true,
+    "lr_giris_boyutu": 230,
+    "l2": 0.001,
+    "adim": 844,
+    "son_kayip": 0.14003525094865438,
+    "gradyan_normu": 3.6413874256583564e-10,
+    "ogrenme_orani": 0.23291989884212008,
+    "gradyan_kontrol_hatasi": 4.733036010073884e-11,
+    "referans": {
+      "kontrol_gecti": true,
+      "kayip_farki": 6.428191312579656e-14,
+      "en_buyuk_olasilik_farki": 3.6139735701823383e-06,
+      "referans_gradyan_normu": 5.565379586401421e-08,
+      "en_buyuk_agirlik_farki": 2.9814430131686748e-06,
+      "sabit_farki": 2.248017545447567e-07,
+      "referans_iterasyon": 93
+    },
+    "kontroller_gecti": true,
+    "model_dosyasi": "PCA20_karesel_LR.npz",
+    "gradyan_toleransi": 1e-09,
+    "maksimum_hizlandirilmis_adim": 5000,
+    "maksimum_newton_adimi": 5,
+    "warm_start": false,
+    "optimizasyon": "FISTA_yeniden_baslatma_ve_Newton_son_duzeltmesi"
+  }
+]

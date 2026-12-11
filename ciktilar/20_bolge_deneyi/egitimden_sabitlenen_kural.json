@@ -1,0 +1,56 @@
+{
+  "secili": "tek_bolge",
+  "egitim_sonuclari": {
+    "tek_bolge": {
+      "mean_patient_dice": 0.5910907018375522,
+      "mean_recall": 0.6329760175214341,
+      "mean_precision": 0.7136227857498083,
+      "zero_overlap_patients": 0,
+      "tp": 205146,
+      "fp": 115500,
+      "fn": 114525
+    },
+    "ilk_iki_bolge": {
+      "mean_patient_dice": 0.5645365110516556,
+      "mean_recall": 0.6342460709973698,
+      "mean_precision": 0.6600431855599426,
+      "zero_overlap_patients": 0,
+      "tp": 205184,
+      "fp": 129482,
+      "fn": 114487
+    },
+    "kalite025": {
+      "mean_patient_dice": 0.5321107667121922,
+      "mean_recall": 0.5575365448199364,
+      "mean_precision": 0.6193122824212676,
+      "zero_overlap_patients": 2,
+      "tp": 186621,
+      "fp": 94397,
+      "fn": 133050
+    },
+    "kalite050": {
+      "mean_patient_dice": 0.4939102162727216,
+      "mean_recall": 0.4988938657490377,
+      "mean_precision": 0.588149858434363,
+      "zero_overlap_patients": 3,
+      "tp": 171190,
+      "fp": 84506,
+      "fn": 148481
+    },
+    "beklenen_dice": {
+      "mean_patient_dice": 0.5900737894336784,
+      "mean_recall": 0.6329760175214341,
+      "mean_precision": 0.7119616674680909,
+      "zero_overlap_patients": 0,
+      "tp": 205146,
+      "fp": 116093,
+      "fn": 114525
+    }
+  },
+  "kalite_modeli_sha256": "fee6a3a02953c2d095e7fe8aaec5906bea800cd4e6fc64fe8b16a6fbee958efb",
+  "piksel_modeli_sha256": "99f48a4d00684e2861b02214654a7e4aff6ce7a0f02d13e4a7ff9db298f01611",
+  "pixel_threshold": 0.85,
+  "validation_used_for_selection": false,
+  "test_used": false,
+  "notlar": "Bu 16 hasta ana egitim grubunun icindeki bolge-egitim hastalaridir. Bu secim puani bagimsiz test sonucu degildir."
+}

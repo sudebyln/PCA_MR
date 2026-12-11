@@ -1,0 +1,23 @@
+{
+  "mevcut": {
+    "mean_patient_dice": 0.7188494709239389,
+    "mean_recall": 0.7796827936499375,
+    "mean_precision": 0.7248853845070815,
+    "zero_overlap_patients": 0,
+    "tp": 286469,
+    "fp": 89331,
+    "fn": 88849
+  },
+  "yeni": {
+    "mean_patient_dice": 0.7188494709239389,
+    "mean_recall": 0.7796827936499375,
+    "mean_precision": 0.7248853845070815,
+    "zero_overlap_patients": 0,
+    "tp": 286469,
+    "fp": 89331,
+    "fn": 88849
+  },
+  "kural": "tek_bolge",
+  "fark": 0.0,
+  "test_used": false
+}

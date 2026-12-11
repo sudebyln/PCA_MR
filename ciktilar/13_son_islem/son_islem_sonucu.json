@@ -1,0 +1,75 @@
+{
+  "durum": "sinirli_2B_son_islem_deneyi_dogrulama_sonuclari",
+  "secili": {
+    "yontem": "gauss1_en_buyuk",
+    "esik": 0.9,
+    "ortalama_hasta_dice": 0.655463486435568
+  },
+  "adaylar": [
+    {
+      "yontem": "ham",
+      "esik": 0.9,
+      "ortalama_hasta_dice": 0.6240729335649218
+    },
+    {
+      "yontem": "gauss1",
+      "esik": 0.9,
+      "ortalama_hasta_dice": 0.641888254264585
+    },
+    {
+      "yontem": "gauss1_min16",
+      "esik": 0.9,
+      "ortalama_hasta_dice": 0.6435939825738265
+    },
+    {
+      "yontem": "gauss1_en_buyuk",
+      "esik": 0.9,
+      "ortalama_hasta_dice": 0.655463486435568
+    },
+    {
+      "yontem": "gauss1_doldur_min16",
+      "esik": 0.9,
+      "ortalama_hasta_dice": 0.6447402870061716
+    }
+  ],
+  "test_kullanildi": false,
+  "hasta_sayisi": 16,
+  "kesit_sayisi": 583,
+  "model_dosyasi": "PCA20_karesel_LR.npz",
+  "model_sha256": "a5e8107c517eaeb15f1ab0b3050c3dbce7e5d6a200dff1b86256fab638b6aa2f",
+  "esik_adaylari": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "sigma": 1,
+  "minimum_alan": 16,
+  "baglilik": 8,
+  "delik_doldurma_arka_plan_bagliligi": 4,
+  "ham_kontrol_puan_farki": 0.0,
+  "yontem_tanimi": {
+    "ham": "p>=esik",
+    "gauss1": "Gaussian sigma1 -> esik",
+    "gauss1_min16": "Gaussian sigma1 -> esik -> 16 pikselden kucuk bilesenleri sil",
+    "gauss1_en_buyuk": "Gaussian sigma1 -> esik -> alan olarak en buyuk 2B bileseni tut",
+    "gauss1_doldur_min16": "Gaussian sigma1 -> esik -> delik doldur -> min16"
+  },
+  "hasta_puani": "tum_kesitlerde_TP_FP_FN_toplanir",
+  "sure_saniye": 152.6941511000041
+}

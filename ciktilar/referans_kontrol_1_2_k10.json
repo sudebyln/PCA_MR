@@ -1,0 +1,20 @@
+{
+  "scikit_learn_surumu": "1.9.1",
+  "negatif_katsayisi": 2,
+  "bilesen_sayisi": 10,
+  "egitim_ornek_sayisi": 77922,
+  "l2": 0.01,
+  "C": 0.00128333461666795,
+  "bizim_kayip": 0.36591090099372775,
+  "referans_kayip": 0.3659109009865153,
+  "mutlak_kayip_farki": 7.212452857174867e-12,
+  "en_buyuk_agirlik_farki": 1.261720585477022e-05,
+  "sabit_terim_farki": 7.940155937413707e-06,
+  "en_buyuk_olasilik_farki": 2.288677666884009e-06,
+  "referans_gradyan_normu": 2.4220254779134876e-10,
+  "referans_iterasyon_sayisi": 11,
+  "kayip_farki_toleransi": 1e-08,
+  "olasilik_farki_toleransi": 0.0001,
+  "referans_gradyan_toleransi": 1e-06,
+  "kontrol_gecti": true
+}
